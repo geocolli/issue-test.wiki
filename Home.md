@@ -1,1 +1,4 @@
-Welcome to the issue-test wiki!
+# Test wiki
+* Foo
+* Bar
+* Baz
